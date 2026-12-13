@@ -6,7 +6,7 @@
 # In CI: the compute-release workflow extracts the binary from the signed Linux
 # release tarball and places it in the build context before running docker build.
 #
-# For local use: pull ghcr.io/deltaforge-org/compute:<version>.
+# For local use: pull ghcr.io/deltaforge-org/deltaforge-compute:<version>.
 #
 # Runtime base: debian-slim with the Vulkan loader (libvulkan1) and the Mesa
 # Vulkan ICDs. The compute node dlopens libvulkan.so.1 only when GPU operators
@@ -30,7 +30,7 @@ LABEL org.opencontainers.image.title="DeltaForge Compute" \
       org.opencontainers.image.licenses="LicenseRef-DeltaForge-Proprietary"
 
 RUN apt-get update \
- && apt-get install -y --no-install-recommends \
+ && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
       ca-certificates \
       libvulkan1 \
       mesa-vulkan-drivers \
