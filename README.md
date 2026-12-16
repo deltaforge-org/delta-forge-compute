@@ -1,19 +1,12 @@
 # DeltaForge Compute Node
 
-The DeltaForge compute node (worker): the process that executes queries. It
-connects to a DeltaForge control plane, pulls work, and runs each query on a
-single node. Scale out by running more compute nodes against the same control
-plane.
+**Run more workloads at once without moving your data or rewriting your queries.**
 
-This repo is the dedicated distribution + support home for the compute node:
-release binaries, the container image, and a Dockerfile, so a worker can be
-pre-shipped in your own images. The compute node also ships inside the full
-DeltaForge package.
+DeltaForge gives teams one set of tables for [scheduled imports](https://deltaforge.org/pipeline-workflow), [graph analysis](https://deltaforge.org/graph) and [reporting](https://deltaforge.org/adbc). As more people use the platform, add workers to keep queries moving when those workloads overlap.
 
-Learn more at **[deltaforge.org](https://deltaforge.org)**.
+Each query runs on one worker. Additional workers increase the number of queries that can run at the same time. Your team keeps its existing connections.
 
-DeltaForge is commercial software with a free Community license. See
-[deltaforge.org/pricing](https://deltaforge.org/pricing).
+[Starting on your desktop?](https://deltaforge.org/install) The app already includes a worker. To expand an installation, [check your plan](https://deltaforge.org/pricing) and choose the container or binary below.
 
 ## Docker (worker pre-shipped)
 

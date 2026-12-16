@@ -22,7 +22,7 @@
 FROM debian:12-slim
 
 LABEL org.opencontainers.image.title="DeltaForge Compute" \
-      org.opencontainers.image.description="Native lakehouse engine for Delta Lake and Apache Iceberg" \
+      org.opencontainers.image.description="Run more queries in parallel as your team grows. Add capacity for SQL, graphs and reporting without moving data." \
       org.opencontainers.image.vendor="DeltaForge" \
       org.opencontainers.image.url="https://deltaforge.org" \
       org.opencontainers.image.documentation="https://deltaforge.org/docs" \
